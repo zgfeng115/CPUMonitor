@@ -1,0 +1,81 @@
+client:
+  name: basic
+  file-system: device-agnostic
+tools: {}
+targets:
+  "CPUMonitor-arm64-apple-macosx-debug.exe": ["<CPUMonitor-arm64-apple-macosx-debug.exe>"]
+  "CPUMonitor-arm64-apple-macosx-debug.module": ["<CPUMonitor-arm64-apple-macosx-debug.module>"]
+  "PackageStructure": ["<PackageStructure>"]
+  "main": ["<CPUMonitor-arm64-apple-macosx-debug.exe>","<CPUMonitor-arm64-apple-macosx-debug.module>"]
+  "test": ["<CPUMonitor-arm64-apple-macosx-debug.exe>","<CPUMonitor-arm64-apple-macosx-debug.module>"]
+default: "main"
+nodes:
+  "/Users/Shared/AIGC/AICoding/CPUMonitor/Sources/":
+    is-directory-structure: true
+    content-exclusion-patterns: [".git",".build"]
+  "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor":
+    is-mutated: true
+commands:
+  "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor-entitlement.plist":
+    tool: write-auxiliary-file
+    inputs: ["<entitlement-plist>","<com.apple.security.get-task-allow>"]
+    outputs: ["/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor-entitlement.plist"]
+    description: "Write auxiliary file /Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor-entitlement.plist"
+
+  "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/Users/Shared/AIGC/AICoding/CPUMonitor/Sources/AppDelegate.swift","/Users/Shared/AIGC/AICoding/CPUMonitor/Sources/AutoLaunchHelper.swift","/Users/Shared/AIGC/AICoding/CPUMonitor/Sources/CPUMonitor.swift","/Users/Shared/AIGC/AICoding/CPUMonitor/Sources/CPUMonitorApp.swift","/Users/Shared/AIGC/AICoding/CPUMonitor/Sources/FloatingView.swift","/Users/Shared/AIGC/AICoding/CPUMonitor/Sources/FloatingWindowController.swift","/Users/Shared/AIGC/AICoding/CPUMonitor/Sources/FullscreenDetector.swift","/Users/Shared/AIGC/AICoding/CPUMonitor/Sources/ProcessInfo.swift","/Users/Shared/AIGC/AICoding/CPUMonitor/Sources/SettingsView.swift","/Users/Shared/AIGC/AICoding/CPUMonitor/Sources/StatusBarController.swift"]
+    outputs: ["/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/sources"]
+    description: "Write auxiliary file /Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/sources"
+
+  "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.product/Objects.LinkFileList":
+    tool: write-auxiliary-file
+    inputs: ["<link-file-list>","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/AppDelegate.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/AutoLaunchHelper.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/CPUMonitor.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/CPUMonitorApp.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/FloatingView.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/FloatingWindowController.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/FullscreenDetector.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/ProcessInfo.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/SettingsView.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/StatusBarController.swift.o"]
+    outputs: ["/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.product/Objects.LinkFileList"]
+    description: "Write auxiliary file /Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.product/Objects.LinkFileList"
+
+  "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt":
+    tool: write-auxiliary-file
+    inputs: ["<swift-get-version>","/Library/Developer/CommandLineTools/usr/bin/swiftc"]
+    outputs: ["/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"]
+    always-out-of-date: "true"
+    description: "Write auxiliary file /Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+
+  "<CPUMonitor-arm64-apple-macosx-debug.exe>":
+    tool: phony
+    inputs: ["<CPUMonitor-arm64-apple-macosx-debug.exe-CodeSigning>"]
+    outputs: ["<CPUMonitor-arm64-apple-macosx-debug.exe>"]
+
+  "<CPUMonitor-arm64-apple-macosx-debug.module>":
+    tool: phony
+    inputs: ["/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/AppDelegate.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/AutoLaunchHelper.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/CPUMonitor.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/CPUMonitorApp.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/FloatingView.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/FloatingWindowController.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/FullscreenDetector.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/ProcessInfo.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/SettingsView.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/StatusBarController.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/Modules/CPUMonitor.swiftmodule"]
+    outputs: ["<CPUMonitor-arm64-apple-macosx-debug.module>"]
+
+  "C.CPUMonitor-arm64-apple-macosx-debug.exe":
+    tool: shell
+    inputs: ["/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/AppDelegate.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/AutoLaunchHelper.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/CPUMonitor.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/CPUMonitorApp.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/FloatingView.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/FloatingWindowController.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/FullscreenDetector.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/ProcessInfo.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/SettingsView.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/StatusBarController.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.product/Objects.LinkFileList"]
+    outputs: ["/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor"]
+    description: "Linking ./.build/arm64-apple-macosx/debug/CPUMonitor"
+    args: ["/Library/Developer/CommandLineTools/usr/bin/swiftc","-L","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug","-o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor","-module-name","CPUMonitor","-Xlinker","-no_warn_duplicate_libraries","-emit-executable","-Xlinker","-alias","-Xlinker","_CPUMonitor_main","-Xlinker","_main","-Xlinker","-rpath","-Xlinker","@loader_path","@/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.product/Objects.LinkFileList","-enable-experimental-feature","StrictConcurrency","-Xlinker","-rpath","-Xlinker","/Library/Developer/CommandLineTools/usr/lib/swift-6.2/macosx","-target","arm64-apple-macosx13.0","-Xlinker","-add_ast_path","-Xlinker","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/Modules/CPUMonitor.swiftmodule","-I","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-L","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-plugin-path","/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing","-sdk","/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk","-g"]
+
+  "C.CPUMonitor-arm64-apple-macosx-debug.exe-entitlements":
+    tool: shell
+    inputs: ["/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor-entitlement.plist"]
+    outputs: ["<CPUMonitor-arm64-apple-macosx-debug.exe-CodeSigning>"]
+    description: "Applying debug entitlements to ./.build/arm64-apple-macosx/debug/CPUMonitor"
+    args: ["codesign","--force","--sign","-","--entitlements","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor-entitlement.plist","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor"]
+
+  "C.CPUMonitor-arm64-apple-macosx-debug.module":
+    tool: shell
+    inputs: ["/Users/Shared/AIGC/AICoding/CPUMonitor/Sources/AppDelegate.swift","/Users/Shared/AIGC/AICoding/CPUMonitor/Sources/AutoLaunchHelper.swift","/Users/Shared/AIGC/AICoding/CPUMonitor/Sources/CPUMonitor.swift","/Users/Shared/AIGC/AICoding/CPUMonitor/Sources/CPUMonitorApp.swift","/Users/Shared/AIGC/AICoding/CPUMonitor/Sources/FloatingView.swift","/Users/Shared/AIGC/AICoding/CPUMonitor/Sources/FloatingWindowController.swift","/Users/Shared/AIGC/AICoding/CPUMonitor/Sources/FullscreenDetector.swift","/Users/Shared/AIGC/AICoding/CPUMonitor/Sources/ProcessInfo.swift","/Users/Shared/AIGC/AICoding/CPUMonitor/Sources/SettingsView.swift","/Users/Shared/AIGC/AICoding/CPUMonitor/Sources/StatusBarController.swift","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/sources"]
+    outputs: ["/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/AppDelegate.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/AutoLaunchHelper.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/CPUMonitor.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/CPUMonitorApp.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/FloatingView.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/FloatingWindowController.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/FullscreenDetector.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/ProcessInfo.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/SettingsView.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/StatusBarController.swift.o","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/Modules/CPUMonitor.swiftmodule"]
+    description: "Compiling Swift Module 'CPUMonitor' (10 sources)"
+    args: ["/Library/Developer/CommandLineTools/usr/bin/swiftc","-module-name","CPUMonitor","-emit-dependencies","-emit-module","-emit-module-path","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/Modules/CPUMonitor.swiftmodule","-output-file-map","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/output-file-map.json","-incremental","-c","@/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/sources","-I","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/Modules","-target","arm64-apple-macosx13.0","-incremental","-enable-batch-mode","-serialize-diagnostics","-index-store-path","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/index/store","-Onone","-enable-testing","-j14","-DSWIFT_PACKAGE","-DDEBUG","-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE","-module-cache-path","/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/ModuleCache","-parseable-output","-Xfrontend","-entry-point-function-name","-Xfrontend","CPUMonitor_main","-swift-version","5","-enable-experimental-feature","StrictConcurrency","-I","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-L","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-plugin-path","/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing","-sdk","/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk","-g","-Xcc","-isysroot","-Xcc","/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk","-Xcc","-fPIC","-Xcc","-g","-package-name","cpumonitor"]
+
+  "PackageStructure":
+    tool: package-structure-tool
+    inputs: ["/Users/Shared/AIGC/AICoding/CPUMonitor/Sources/","/Users/Shared/AIGC/AICoding/CPUMonitor/Package.swift","/Users/Shared/AIGC/AICoding/CPUMonitor/Package.resolved"]
+    outputs: ["<PackageStructure>"]
+    description: "Planning build"
+    allow-missing-inputs: true
+

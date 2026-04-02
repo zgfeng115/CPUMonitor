@@ -1,0 +1,75 @@
+{
+  "": {
+    "swift-dependencies": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/primary.swiftdeps"
+  },
+  "/Users/Shared/AIGC/AICoding/CPUMonitor/Sources/AppDelegate.swift": {
+    "dependencies": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/AppDelegate.d",
+    "object": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/AppDelegate.swift.o",
+    "swiftmodule": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/AppDelegate~partial.swiftmodule",
+    "swift-dependencies": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/AppDelegate.swiftdeps",
+    "diagnostics": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/AppDelegate.dia"
+  },
+  "/Users/Shared/AIGC/AICoding/CPUMonitor/Sources/AutoLaunchHelper.swift": {
+    "dependencies": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/AutoLaunchHelper.d",
+    "object": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/AutoLaunchHelper.swift.o",
+    "swiftmodule": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/AutoLaunchHelper~partial.swiftmodule",
+    "swift-dependencies": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/AutoLaunchHelper.swiftdeps",
+    "diagnostics": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/AutoLaunchHelper.dia"
+  },
+  "/Users/Shared/AIGC/AICoding/CPUMonitor/Sources/CPUMonitor.swift": {
+    "dependencies": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/CPUMonitor.d",
+    "object": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/CPUMonitor.swift.o",
+    "swiftmodule": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/CPUMonitor~partial.swiftmodule",
+    "swift-dependencies": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/CPUMonitor.swiftdeps",
+    "diagnostics": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/CPUMonitor.dia"
+  },
+  "/Users/Shared/AIGC/AICoding/CPUMonitor/Sources/CPUMonitorApp.swift": {
+    "dependencies": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/CPUMonitorApp.d",
+    "object": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/CPUMonitorApp.swift.o",
+    "swiftmodule": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/CPUMonitorApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/CPUMonitorApp.swiftdeps",
+    "diagnostics": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/CPUMonitorApp.dia"
+  },
+  "/Users/Shared/AIGC/AICoding/CPUMonitor/Sources/FloatingView.swift": {
+    "dependencies": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/FloatingView.d",
+    "object": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/FloatingView.swift.o",
+    "swiftmodule": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/FloatingView~partial.swiftmodule",
+    "swift-dependencies": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/FloatingView.swiftdeps",
+    "diagnostics": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/FloatingView.dia"
+  },
+  "/Users/Shared/AIGC/AICoding/CPUMonitor/Sources/FloatingWindowController.swift": {
+    "dependencies": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/FloatingWindowController.d",
+    "object": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/FloatingWindowController.swift.o",
+    "swiftmodule": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/FloatingWindowController~partial.swiftmodule",
+    "swift-dependencies": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/FloatingWindowController.swiftdeps",
+    "diagnostics": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/FloatingWindowController.dia"
+  },
+  "/Users/Shared/AIGC/AICoding/CPUMonitor/Sources/FullscreenDetector.swift": {
+    "dependencies": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/FullscreenDetector.d",
+    "object": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/FullscreenDetector.swift.o",
+    "swiftmodule": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/FullscreenDetector~partial.swiftmodule",
+    "swift-dependencies": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/FullscreenDetector.swiftdeps",
+    "diagnostics": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/FullscreenDetector.dia"
+  },
+  "/Users/Shared/AIGC/AICoding/CPUMonitor/Sources/ProcessInfo.swift": {
+    "dependencies": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/ProcessInfo.d",
+    "object": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/ProcessInfo.swift.o",
+    "swiftmodule": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/ProcessInfo~partial.swiftmodule",
+    "swift-dependencies": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/ProcessInfo.swiftdeps",
+    "diagnostics": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/ProcessInfo.dia"
+  },
+  "/Users/Shared/AIGC/AICoding/CPUMonitor/Sources/SettingsView.swift": {
+    "dependencies": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/SettingsView.d",
+    "object": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/SettingsView.swift.o",
+    "swiftmodule": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/SettingsView~partial.swiftmodule",
+    "swift-dependencies": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/SettingsView.swiftdeps",
+    "diagnostics": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/SettingsView.dia"
+  },
+  "/Users/Shared/AIGC/AICoding/CPUMonitor/Sources/StatusBarController.swift": {
+    "dependencies": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/StatusBarController.d",
+    "object": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/StatusBarController.swift.o",
+    "swiftmodule": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/StatusBarController~partial.swiftmodule",
+    "swift-dependencies": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/StatusBarController.swiftdeps",
+    "diagnostics": "/Users/Shared/AIGC/AICoding/CPUMonitor/.build/arm64-apple-macosx/debug/CPUMonitor.build/StatusBarController.dia"
+  }
+}
