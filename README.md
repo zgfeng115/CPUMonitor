@@ -8,6 +8,12 @@ A clean and elegant macOS CPU monitoring app that displays the highest CPU-consu
 ![Swift](https://img.shields.io/badge/swift-5.9-orange)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
+## 截图 / Screenshots
+
+| 悬浮窗 / Floating Window | 菜单 / Menu | 设置 / Settings |
+|:---:|:---:|:---:|
+| ![Floating Window](screenshots/floating-window.png) | ![Menu](screenshots/menu.png) | ![Settings](screenshots/settings.png) |
+
 ---
 
 ## 开发原因 / Why This App
