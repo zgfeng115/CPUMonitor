@@ -9,6 +9,11 @@ class CPUMonitor: ObservableObject {
     @Published var topProcessName: String = ""
 
     private var timer: Timer?
+    
+    // Debug logging control
+    private var isDebugLoggingEnabled: Bool {
+        return UserDefaults.standard.bool(forKey: "debugLoggingEnabled")
+    }
 
     func startMonitoring() {
         timer?.invalidate()
@@ -27,6 +32,12 @@ class CPUMonitor: ObservableObject {
     func stopMonitoring() {
         timer?.invalidate()
         timer = nil
+    }
+
+    private func log(_ message: String) {
+        if isDebugLoggingEnabled {
+            NSLog("[CPU] \(message)")
+        }
     }
 
     private func updateCPU() {
