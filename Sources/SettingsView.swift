@@ -38,7 +38,7 @@ struct SettingsView: View {
                         .foregroundColor(.secondary)
                     HStack {
                         Circle().fill(Color.green).frame(width: 8, height: 8)
-                        Text("正常 / Normal: \u003c \(Int(warningThreshold / 2))%")
+                        Text("正常 / Normal: < \(Int(warningThreshold / 2))%")
                             .font(.caption)
                     }
                     HStack {
@@ -48,7 +48,7 @@ struct SettingsView: View {
                     }
                     HStack {
                         Circle().fill(Color.red).frame(width: 8, height: 8)
-                        Text("警告 / Critical: \u003e \(Int(warningThreshold))%")
+                        Text("警告 / Critical: > \(Int(warningThreshold))%")
                             .font(.caption)
                     }
                 }
